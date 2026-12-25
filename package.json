@@ -1,6 +1,6 @@
 {
   "name": "@unabandoned/parse-asn1",
-  "version": "5.2.6",
+  "version": "5.2.7",
   "files": [
     "aesid.json",
     "asn1.js",
