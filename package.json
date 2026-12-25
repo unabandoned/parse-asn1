@@ -2,7 +2,6 @@
   "name": "@unabandoned/parse-asn1",
   "version": "5.2.6",
   "files": [
-    "CHANGELOG.md",
     "aesid.json",
     "asn1.js",
     "certificate.js",
